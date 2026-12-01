@@ -498,6 +498,10 @@
 
   function updateHeaderTelemetry(cat) {
     els.statCount.textContent = String(cat.track_count);
+    const allTab = els.categoryTabs.querySelector('[data-cat="all"]');
+    if (allTab) {
+      allTab.textContent = `All (${cat.track_count})`;
+    }
     els.statLufs.textContent = `${cat.avg_lufs.toFixed(2)} LUFS`;
     const rom = cat.sync_summary.rom_studio_3d;
     const dc13 = cat.sync_summary.dead_channel_13;

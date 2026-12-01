@@ -138,6 +138,8 @@ def classify_track(slug: str) -> Dict[str, str]:
         return {"category": "chill_tokyo", "category_label": "Chill Tokyo"}
     if slug.startswith("hit"):
         return {"category": "anime_hits", "category_label": "Anime Hits"}
+    if slug.startswith("sa"):
+        return {"category": "sonic_adventure", "category_label": "Sonic Adventure"}
     return {"category": "other", "category_label": "Other"}
 
 
@@ -197,6 +199,17 @@ def compute_invideo_metadata(slug: str, duration_sec: float, synth_verified: boo
             ],
             "youtube_role": "DEAD CHANNEL 13 late-night recap / Episode 03 dialogue underscore",
             "hook_guidance": "Instrumental 82 BPM bed leaves clean midband room for Japanese voice dialogue.",
+            "rights_badge": rights_badge,
+        }
+    if slug == "sa01-midnight-funk-jazz-fusion":
+        return {
+            "bus": "BUS_MUSIC",
+            "duck_db": -11.0,
+            "cue_windows": [
+                {"label": "Full 104-Bar Circular SA1 x SA2 Funk Fusion Suite", "start_sec": 0.0, "end_sec": duration_sec, "start_f24": 0, "end_f24": round(duration_sec * 24)}
+            ],
+            "youtube_role": "3D ROM Studio & Gaming longform midnight jazz-fusion / funk groove bed (114 BPM)",
+            "hook_guidance": "5 connected 8-bar bass-swap bridges keep groove continuous; duck -11 dB under voiceover.",
             "rights_badge": rights_badge,
         }
     return {

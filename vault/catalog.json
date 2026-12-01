@@ -1,7 +1,7 @@
 {
-    "generated":  "2026-11-25T10:46:31-06:00",
+    "generated":  "2026-11-27T21:12:09-06:00",
     "vaultRoot":  "G:\\My Drive\\Antigravity\\Projects\\Google Flow-music\\vault",
-    "trackCount":  14,
+    "trackCount":  15,
     "tracks":  [
                    {
                        "slug":  "chill01-champloo-canyon-pure",
@@ -394,6 +394,48 @@
                                                      }
                                  },
                        "trackDir":  "G:\\My Drive\\Antigravity\\Projects\\Google Flow-music\\vault\\rom03-console-vault-bgm"
+                   },
+                   {
+                       "slug":  "sa01-midnight-funk-jazz-fusion",
+                       "title":  "Sonic Adventure Midnight Funk \u0026 Jazz Fusion (SA1 x SA2 114 BPM Connected Mix)",
+                       "artist":  "Chase (@chaseham00) / Google Flow Music",
+                       "bpm":  114.0,
+                       "key":  "A major / F# minor / D major",
+                       "timeSignature":  "4/4",
+                       "moods":  [
+                                     "funk",
+                                     "jazz-fusion",
+                                     "midnight",
+                                     "groove",
+                                     "sonic-adventure",
+                                     "loopable"
+                                 ],
+                       "genre":  "90s Dreamcast Jazz-Fusion, Slap Bass \u0026 Midnight Arcade Funk Mix",
+                       "instrumental":  true,
+                       "loopable":  true,
+                       "licenseTier":  "Personal Mashup Reference (Generate Original in Flow Music for Commercial Use)",
+                       "synthIdVerified":  false,
+                       "targets":  [
+                                       "rom_studio_3d",
+                                       "youtube_remaster"
+                                   ],
+                       "hasMaster":  true,
+                       "masterPath":  "G:\\My Drive\\Antigravity\\Projects\\Google Flow-music\\vault\\sa01-midnight-funk-jazz-fusion\\master.wav",
+                       "durationSec":  218.9474,
+                       "sampleRate":  48000,
+                       "availableStems":  [
+                                              "instruments"
+                                          ],
+                       "stems":  {
+                                     "instruments":  {
+                                                         "path":  "G:\\My Drive\\Antigravity\\Projects\\Google Flow-music\\vault\\sa01-midnight-funk-jazz-fusion\\stems\\instruments.wav",
+                                                         "durationSec":  218.9474,
+                                                         "sampleRate":  48000,
+                                                         "channels":  2,
+                                                         "bytes":  42037974
+                                                     }
+                                 },
+                       "trackDir":  "G:\\My Drive\\Antigravity\\Projects\\Google Flow-music\\vault\\sa01-midnight-funk-jazz-fusion"
                    },
                    {
                        "slug":  "sonic23-bebop-fusion",
