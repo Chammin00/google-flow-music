@@ -1,0 +1,296 @@
+/* ==========================================================================
+   Chase Studio — Nocturne Atelier (Default) + Spatial Glass (Toggle)
+   Canonical Flagship Dashboard Design System v1.0
+   Replaces all legacy Dark Ops Command Deck & 3-Pane Split Workbench themes.
+   ========================================================================== */
+
+:root,
+html[data-dash-theme="nocturne"] {
+  --ns-serif: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif;
+  --ns-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --ns-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Nocturne Atelier Palette */
+  --ns-bg-base: #0A0C11;
+  --ns-bg-gradient:
+    radial-gradient(ellipse 70% 55% at 84% 6%, rgba(197, 160, 89, 0.22) 0%, transparent 62%),
+    radial-gradient(ellipse 55% 60% at 10% 92%, rgba(44, 62, 80, 0.42) 0%, transparent 65%),
+    linear-gradient(160deg, #0D1017 0%, #141720 48%, #0A0C11 100%);
+  --ns-glass: linear-gradient(180deg, rgba(255, 255, 255, 0.068) 0%, rgba(255, 255, 255, 0.026) 100%);
+  --ns-glass-hover: linear-gradient(180deg, rgba(255, 255, 255, 0.095) 0%, rgba(255, 255, 255, 0.04) 100%);
+  --ns-recess: rgba(8, 10, 14, 0.46);
+  --ns-border: rgba(255, 255, 255, 0.095);
+  --ns-border-top: rgba(255, 244, 224, 0.24);
+  --ns-shadow: 0 20px 50px rgba(0, 0, 0, 0.46);
+  --ns-text: #F5F2EB;
+  --ns-text-muted: rgba(245, 242, 235, 0.62);
+  --ns-accent: #D4B475;
+  --ns-accent-strong: #E6D5B8;
+  --ns-accent-ink: #111318;
+  --ns-accent-soft: rgba(212, 180, 117, 0.16);
+  --ns-ok: #6EE7B7;
+  --ns-warn: #FCD34D;
+  --ns-danger: #FCA5A5;
+
+  /* Map common legacy CSS variables so existing components inherit automatically */
+  --bg: var(--ns-bg-base);
+  --bg-canvas: var(--ns-bg-base);
+  --bg-primary: var(--ns-bg-base);
+  --bg-surface: rgba(20, 23, 32, 0.68);
+  --bg-elevated: rgba(28, 32, 44, 0.72);
+  --bg-card: rgba(255, 255, 255, 0.05);
+  --bg-card-hover: rgba(255, 255, 255, 0.08);
+  --surface: rgba(255, 255, 255, 0.055);
+  --card: rgba(255, 255, 255, 0.055);
+  --border: var(--ns-border);
+  --border-color: var(--ns-border);
+  --border-muted: rgba(255, 255, 255, 0.07);
+  --text: var(--ns-text);
+  --text-main: var(--ns-text);
+  --text-primary: var(--ns-text);
+  --text-secondary: var(--ns-text-muted);
+  --text-muted: var(--ns-text-muted);
+  --muted: var(--ns-text-muted);
+  --accent: var(--ns-accent);
+  --accent-hover: var(--ns-accent-strong);
+  --primary: var(--ns-accent-strong);
+}
+
+html[data-dash-theme="spatial"] {
+  /* Spatial Glass (Expressive Atmospheric Frosted) */
+  --ns-bg-base: #0F172A;
+  --ns-bg-gradient:
+    radial-gradient(circle at 16% 18%, rgba(56, 189, 248, 0.34) 0%, transparent 46%),
+    radial-gradient(circle at 84% 14%, rgba(168, 85, 247, 0.28) 0%, transparent 44%),
+    radial-gradient(circle at 58% 88%, rgba(14, 165, 233, 0.30) 0%, transparent 48%),
+    linear-gradient(135deg, #0F172A 0%, #1E1B4B 52%, #0C4A6E 100%);
+  --ns-glass: linear-gradient(180deg, rgba(255, 255, 255, 0.145) 0%, rgba(255, 255, 255, 0.075) 100%);
+  --ns-glass-hover: linear-gradient(180deg, rgba(255, 255, 255, 0.19) 0%, rgba(255, 255, 255, 0.10) 100%);
+  --ns-recess: rgba(15, 23, 42, 0.34);
+  --ns-border: rgba(255, 255, 255, 0.20);
+  --ns-border-top: rgba(255, 255, 255, 0.38);
+  --ns-shadow: 0 18px 46px rgba(4, 10, 28, 0.38), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+  --ns-text: #FFFFFF;
+  --ns-text-muted: rgba(255, 255, 255, 0.72);
+  --ns-accent: #38BDF8;
+  --ns-accent-strong: #FFFFFF;
+  --ns-accent-ink: #0F172A;
+  --ns-accent-soft: rgba(255, 255, 255, 0.16);
+  --ns-ok: #6EE7B7;
+  --ns-warn: #FDE68A;
+  --ns-danger: #FDA4AF;
+
+  --bg: var(--ns-bg-base);
+  --bg-canvas: var(--ns-bg-base);
+  --bg-primary: var(--ns-bg-base);
+  --bg-surface: rgba(255, 255, 255, 0.10);
+  --bg-elevated: rgba(255, 255, 255, 0.15);
+  --bg-card: rgba(255, 255, 255, 0.11);
+  --bg-card-hover: rgba(255, 255, 255, 0.16);
+  --surface: rgba(255, 255, 255, 0.11);
+  --card: rgba(255, 255, 255, 0.11);
+  --border: var(--ns-border);
+  --border-color: var(--ns-border);
+  --border-muted: rgba(255, 255, 255, 0.14);
+  --text: var(--ns-text);
+  --text-main: var(--ns-text);
+  --text-primary: var(--ns-text);
+  --text-secondary: var(--ns-text-muted);
+  --text-muted: var(--ns-text-muted);
+  --muted: var(--ns-text-muted);
+  --accent: var(--ns-accent);
+  --accent-hover: var(--ns-accent-strong);
+  --primary: var(--ns-accent-strong);
+}
+
+/* Global Canvas + Organic Film Grain (Eliminates flat AI/Ops look) */
+html, body {
+  background-color: var(--ns-bg-base) !important;
+  background-image: var(--ns-bg-gradient) !important;
+  background-attachment: fixed !important;
+  color: var(--ns-text) !important;
+  font-family: var(--ns-sans) !important;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.045;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Hide legacy cosmic canvas overlays if still injected by scripts */
+canvas#cosmic-bg,
+canvas.cosmic-canvas,
+.cosmic-bg {
+  display: none !important;
+}
+
+/* Editorial Typography Hierarchy */
+h1, .brand-title, .hub-title h1, .hero-title {
+  font-family: var(--ns-serif) !important;
+  letter-spacing: -0.015em !important;
+  font-weight: 600 !important;
+  color: var(--ns-text) !important;
+}
+
+.kpi-value, .stat-value, .metric .val, .big-stat, .metric-value {
+  font-family: var(--ns-serif) !important;
+  font-variant-numeric: tabular-nums !important;
+  color: var(--ns-text) !important;
+}
+
+/* Top Headers & Navigation Bars — Smoked / Frosted Glass */
+header, .topbar, .top-header, .header-bar, .navbar, .top-action-bar {
+  background: var(--ns-glass) !important;
+  backdrop-filter: blur(24px) saturate(125%) !important;
+  -webkit-backdrop-filter: blur(24px) saturate(125%) !important;
+  border-color: var(--ns-border) !important;
+  border-top-color: var(--ns-border-top) !important;
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.28) !important;
+}
+
+/* Glass Cards, Panels, Modals, Sidebars */
+.card, .panel, .kpi-card, .metric-card, .stat-card, .widget, .box, .tile,
+.glass-card, .project-card, .service-card, .spark-box, .sidebar, .left-sidebar,
+.inspector, .right-inspector, aside, .modal-content, .drawer {
+  background: var(--ns-glass) !important;
+  backdrop-filter: blur(24px) saturate(120%) !important;
+  -webkit-backdrop-filter: blur(24px) saturate(120%) !important;
+  border: 1px solid var(--ns-border) !important;
+  border-top-color: var(--ns-border-top) !important;
+  border-radius: 18px !important;
+  box-shadow: var(--ns-shadow) !important;
+  color: var(--ns-text) !important;
+}
+
+.card:hover, .kpi-card:hover, .project-card:hover, .widget:hover {
+  background: var(--ns-glass-hover) !important;
+  border-top-color: var(--ns-accent) !important;
+}
+
+/* Recessed Wells (Charts, Logs, Code, Inner Metrics) */
+.metric, .sub-card, .recess, .log-box, pre, code, .terminal, .console-output,
+.search-box, input, select, textarea {
+  background: var(--ns-recess) !important;
+  border: 1px solid var(--ns-border) !important;
+  color: var(--ns-text) !important;
+  border-radius: 12px !important;
+}
+
+input::placeholder, textarea::placeholder {
+  color: var(--ns-text-muted) !important;
+}
+
+/* Break apart cramped 3-pane split workbench walls into floating glass panes */
+.layout, .app-body, .workspace-grid {
+  gap: 16px !important;
+  padding: 16px !important;
+  background: transparent !important;
+}
+
+/* Refined Buttons & Pills */
+button, .btn, .header-btn, .pill, .tab, .nav-item {
+  transition: background 0.18s ease, border-color 0.18s ease, transform 0.15s ease, color 0.18s ease;
+}
+
+.btn.primary, .btn-primary, .btn-accent, .header-btn.primary, button.primary,
+.tab.active, .nav-item.active {
+  background: var(--ns-accent-strong) !important;
+  color: var(--ns-accent-ink) !important;
+  border-color: transparent !important;
+  font-weight: 600 !important;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.22) !important;
+}
+
+.btn:not(.primary):not(.btn-primary):not(.btn-accent):not(.danger),
+.header-btn:not(.primary),
+.pill:not(.ok):not(.warn):not(.danger) {
+  background: rgba(255, 255, 255, 0.07) !important;
+  border: 1px solid var(--ns-border) !important;
+  color: var(--ns-text) !important;
+  border-radius: 999px !important;
+}
+
+.btn:not(.primary):hover, .header-btn:not(.primary):hover {
+  background: rgba(255, 255, 255, 0.13) !important;
+  border-color: var(--ns-border-top) !important;
+}
+
+/* Tables */
+table {
+  border-collapse: separate !important;
+  border-spacing: 0 !important;
+}
+th {
+  color: var(--ns-accent) !important;
+  font-weight: 600 !important;
+  border-bottom: 1px solid var(--ns-border) !important;
+  background: transparent !important;
+}
+td {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06) !important;
+  color: var(--ns-text) !important;
+}
+tr:hover td {
+  background: rgba(255, 255, 255, 0.04) !important;
+}
+
+/* Progress Bars — Champagne Gold (Nocturne) / Luminous Sky (Spatial) */
+.bar, .progress-bar {
+  background: rgba(255, 255, 255, 0.08) !important;
+  border-radius: 999px !important;
+  overflow: hidden;
+}
+.bar-fill, .progress-fill {
+  background: linear-gradient(90deg, var(--ns-accent), var(--ns-accent-strong)) !important;
+  border-radius: 999px !important;
+}
+
+/* Muted / Subtitles */
+.subtitle, .muted, .hint, .meta-line, .kpi-subtext, .card-desc {
+  color: var(--ns-text-muted) !important;
+}
+
+/* Floating Theme Switcher Pill (Nocturne Atelier <-> Spatial Glass) */
+#ns-theme-switcher {
+  position: fixed;
+  bottom: 18px;
+  right: 18px;
+  z-index: 99999;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 999px;
+  background: rgba(12, 15, 22, 0.72);
+  backdrop-filter: blur(20px) saturate(140%);
+  -webkit-backdrop-filter: blur(20px) saturate(140%);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+  font-family: var(--ns-sans);
+}
+
+#ns-theme-switcher button {
+  border: none !important;
+  background: transparent !important;
+  color: rgba(255, 255, 255, 0.72) !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  padding: 6px 12px !important;
+  border-radius: 999px !important;
+  cursor: pointer !important;
+  line-height: 1.2 !important;
+  box-shadow: none !important;
+}
+
+#ns-theme-switcher button[aria-pressed="true"] {
+  background: var(--ns-accent-strong) !important;
+  color: var(--ns-accent-ink) !important;
+  font-weight: 600 !important;
+}
